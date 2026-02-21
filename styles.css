@@ -29,9 +29,19 @@ body {
 
 .nav-bar ul {
     display: flex;
-    list-style: none;
+    position: absolute;
 }
 
 .nav-bar ul li a {
+    position: relative;
+    height: 128px;
+    width: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
+}
+
+.nav-bar ul li a {
+    
 }
